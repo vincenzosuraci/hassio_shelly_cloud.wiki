@@ -21,5 +21,14 @@ In the HTTP POST request, must be defined the following POST parameters:
 If everything goes well you should receive as response like this:
 
 ```
-{"isok":true,"data":{"token":<TOKEN>,"lang":"it","timezone":"Europe\/Rome","user_api_url":"https:\/\/shelly-2-eu.shelly.cloud","notifications_urls":["https:\/\/shelly-2-eu.shelly.cloud:6110"]}}
+{
+    "isok": true,
+    "data": {
+        "token": <TOKEN>,
+        "lang": "it",
+        "timezone": "Europe\/Rome",
+        "user_api_url": "https:\/\/shelly-2-eu.shelly.cloud",
+        "notifications_urls":["https://shelly-2-eu.shelly.cloud:6110"]
+    }
+}
 ```
