@@ -26,7 +26,7 @@ If everything goes well you should receive as response like this:
     "data": {
         "token": "<TOKEN>",
         "lang": "it",
-        "timezone": "Europe\/Rome",
+        "timezone": "Europe/Rome",
         "user_api_url": "https://shelly-2-eu.shelly.cloud",
         "notifications_urls":["https://shelly-2-eu.shelly.cloud:6110"]
     }
