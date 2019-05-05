@@ -14,7 +14,7 @@ The objective of this phase is to get the **token** that will be necessary for t
 
 In order to get the token, it is necessary to perform a **HTTP POST request** to the following URL: `https://api.shelly.cloud/auth/login`.
 
-In the HTTP POST request, must be defined the following POST parameters:
+In the HTTP POST request, must be defined the following **POST parameters**:
 * `email`: the e-mail provided when you registered to Shelly Cloud;
 * `password`: the password provided when you registered to Shelly Cloud, **hashed using SHA1 protocol**;
 
@@ -32,3 +32,24 @@ If everything goes well you should receive as response like this:
     }
 }
 ```
+
+You should keep note of the <TOKEN> string for the next phases.
+
+## List of devices
+The objective of this phase is to get the list of devices you can monitor and control with the given account. 
+
+In order to get the list, it is necessary to perform a **HTTP POST request** to the following URL: `https://shelly-2-eu.shelly.cloud/interface/device/list`.
+
+In the HTTP POST request, must be defined the following **header option**:
+* `Authorization: Bearer <TOKEN>`
+
+## Status of devices
+The objective of this phase is to get the status of all the devices you can monitor and control with the given account. 
+
+In order to get the list, it is necessary to perform a **HTTP GET request** to the following URL: `https://shelly-2-eu.shelly.cloud/device/all_status?_=<CURRENT_TIMESTAMP>`.
+
+Where `<CURRENT_TIMESTAMP>` represents the number of seconds since the epoch, as seconds. Note that the "epoch" is defined as the start of January 1st, 1970 in UTC.
+
+In the HTTP GET request, must be defined the following **header option**:
+* `Authorization: Bearer <TOKEN>`
+
