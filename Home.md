@@ -24,7 +24,7 @@ If everything goes well you should receive as response like this:
 {
     "isok": true,
     "data": {
-        "token": <TOKEN>,
+        "token": "<TOKEN>",
         "lang": "it",
         "timezone": "Europe\/Rome",
         "user_api_url": "https://shelly-2-eu.shelly.cloud",
