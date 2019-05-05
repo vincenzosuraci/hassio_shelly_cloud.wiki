@@ -53,3 +53,11 @@ Where `<CURRENT_TIMESTAMP>` represents the number of seconds since the epoch, as
 In the HTTP GET request, must be defined the following **header option**:
 * `Authorization: Bearer <TOKEN>`
 
+# Event-driven strategy
+The main drawback of a time-driven strategy is that periodically you have to poll the device list and their status. If nothing changes, that poll is useless. If something changes after a poll, you'll get informed about it only during the next poll.
+
+An event-driven strategy overcome these issues, establishing a continuous communications between the Cloud and the custom-component. To implement an event-driven strategy, the Shelly Cloud server offer a mechanism called **websocket**.
+
+In order to setup a websocket, you shoud take note of the list of `notifications_urls` get during the above mentioned Login phase.
+
+**How to establish a websocket from the `notifications_urls` ???**
