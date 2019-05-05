@@ -33,7 +33,7 @@ If everything goes well you should receive as response like this:
 }
 ```
 
-You should keep note of the <TOKEN> string for the next phases.
+You should keep note of the `<TOKEN>` string for the next phases.
 
 ## List of devices
 The objective of this phase is to get the list of devices you can monitor and control with the given account. 
