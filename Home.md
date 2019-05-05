@@ -20,4 +20,6 @@ In the HTTP POST request, must be defined the following POST parameters:
 
 If everything goes well you should receive as response like this:
 
-`{"isok":true,"data":{"token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczpcL1wvYXBpLnNoZWxseS5jbG91ZFwvIiwic3ViIjoiU2hlbGx5IENsb3VkIiwiaWF0IjoxNTU3MDU4NzAxLCJleHAiOjE1NTcxNDUxMDEsInVzZXJfaWQiOiIxOTc0MCIsImxvZ2luX2lkIjoiNDQxNzQzNyIsInVzZXJfYXBpX3VybCI6Imh0dHBzOlwvXC9zaGVsbHktMi1ldS5zaGVsbHkuY2xvdWQifQ.KfL7P3Td5T7VytyCxtx3jed50675CaI6jXdxE3jFZWA","lang":"it","timezone":"Europe\/Rome","user_api_url":"https:\/\/shelly-2-eu.shelly.cloud","notifications_urls":["https:\/\/shelly-2-eu.shelly.cloud:6110"]}}`
+```
+{"isok":true,"data":{"token":<TOKEN>,"lang":"it","timezone":"Europe\/Rome","user_api_url":"https:\/\/shelly-2-eu.shelly.cloud","notifications_urls":["https:\/\/shelly-2-eu.shelly.cloud:6110"]}}
+```
