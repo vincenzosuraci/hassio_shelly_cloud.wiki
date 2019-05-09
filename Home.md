@@ -35,6 +35,13 @@ If everything goes well you should receive as response like this:
 
 You should keep note of the `<TOKEN>` string for the next phases.
 
+If you get this error:
+```
+2019-05-09 19:06:56 ERROR (MainThread) [shelly_cloud_init] wrong_instance : Could not fullfil query, please re-login!
+```
+it means that ???
+
+
 ## List of devices
 The objective of this phase is to get the list of devices you can monitor and control with the given account. 
 
