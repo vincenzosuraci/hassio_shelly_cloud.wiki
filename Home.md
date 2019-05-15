@@ -27,28 +27,28 @@ If everything goes well you should receive as response like this:
         "token": "<TOKEN>",
         "lang": "it",
         "timezone": "Europe/Rome",
-        "user_api_url": "https://shelly-2-eu.shelly.cloud",
-        "notifications_urls":["https://shelly-2-eu.shelly.cloud:6110"]
+        "user_api_url": "<URL>",
+        "notifications_urls":["<URL>:6110"]
     }
 }
 ```
 
-You should keep note of the `<TOKEN>` string for the next phases.
-
-If you get this error:
-```
-2019-05-09 19:06:56 ERROR (MainThread) [shelly_cloud_init] wrong_instance : Could not fullfil query, please re-login!
-```
-it means that ???
+You should keep note of the `<TOKEN>` and `<URL>` strings for the next phases.
 
 
 ## List of devices
 The objective of this phase is to get the list of devices you can monitor and control with the given account. 
 
-In order to get the list, it is necessary to perform a **HTTP POST request** to the following URL: `https://shelly-2-eu.shelly.cloud/interface/device/list`.
+In order to get the list, it is necessary to perform a **HTTP POST request** to `<URL>/interface/device/list`.
 
 In the HTTP POST request, must be defined the following **header option**:
 * `Authorization: Bearer <TOKEN>`
+
+If you get this error:
+```
+2019-05-09 19:06:56 ERROR (MainThread) [shelly_cloud_init] wrong_instance : Could not fullfil query, please re-login!
+```
+It means that you used a wrong `<URL>`...
 
 ## Status of devices
 The objective of this phase is to get the status of all the devices you can monitor and control with the given account. 
