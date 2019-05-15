@@ -53,7 +53,7 @@ It means that you used a wrong `<URL>`...
 ## Status of devices
 The objective of this phase is to get the status of all the devices you can monitor and control with the given account. 
 
-In order to get the list, it is necessary to perform a **HTTP GET request** to the following URL: `https://shelly-2-eu.shelly.cloud/device/all_status?_=<CURRENT_TIMESTAMP>`.
+In order to get the list, it is necessary to perform a **HTTP GET request** to the following URL: `<URL>/device/all_status?_=<CURRENT_TIMESTAMP>`.
 
 Where `<CURRENT_TIMESTAMP>` represents the number of seconds since the epoch, as seconds. Note that the "epoch" is defined as the start of January 1st, 1970 in UTC.
 
